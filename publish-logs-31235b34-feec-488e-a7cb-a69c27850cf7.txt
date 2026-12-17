@@ -1,0 +1,54 @@
+===== mise install =====
+mise all tools are installed
+
+===== .figma/make/setup =====
+
+===== .figma/make/install =====
+Lockfile is up to date, resolution step is skipped
+Progress: resolved 1, reused 0, downloaded 0, added 0
+Packages: +47
++++++++++++++++++++++++++++++++++++++++++++++++
+Progress: resolved 47, reused 47, downloaded 0, added 47, done
+
+dependencies:
++ react 19.2.4
++ react-dom 19.2.4
+
+devDependencies:
++ @tailwindcss/vite 4.2.2
++ @types/node 22.19.17
++ @types/react 19.2.14
++ @types/react-dom 19.2.3
++ @vitejs/plugin-react 6.0.1
++ oxfmt 0.2.0
++ tailwindcss 4.2.2
++ typescript 5.9.3
++ vite 8.0.3
+
+Done in 1.3s using pnpm v10.34.3
+
+===== .figma/make/deploy =====
+
+> figma-make-app@1.0.0 build /workspaces/default/.publishing
+> vite build
+
+vite v8.0.3 building client environment for production...
+[2Ktransforming...✓ 20 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/robots.txt                               0.02 kB │ gzip:   0.04 kB
+dist/index.html                               0.98 kB │ gzip:   0.45 kB
+dist/assets/txnjrnyadminmaker-Dd-FGBDy.png  173.76 kB
+dist/assets/index-DOgVYV9k.css               37.02 kB │ gzip:   8.15 kB
+dist/assets/index-CnH-ODSb.js               527.53 kB │ gzip: 143.14 kB
+
+✓ built in 278ms
+[plugin builtin:vite-reporter] 
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+Hashed 5 files
+Uploading 5 files...
+Uploaded 5 files (722.01 KB)
+Deploy completed! URL: https://stone-access-01443438.figma.site
